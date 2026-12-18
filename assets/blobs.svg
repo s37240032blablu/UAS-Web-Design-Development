@@ -1,0 +1,40 @@
+<svg width="656" height="759" viewBox="0 0 656 759" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_52_70)">
+<use xlink:href="#stroke0_52_70" fill="#FFD98A"/>
+<mask id="stroke1_52_70" maskUnits="userSpaceOnUse" x="-4.81253" y="-5.08531" width="665.361" height="767.914" fill="black">
+<rect fill="white" x="-4.81253" y="-5.08531" width="665.361" height="767.914"/>
+<use xlink:href="#stroke0_52_70"/>
+</mask>
+<path d="M431.745 80.1771C371.695 69.8757 316.711 149.644 257.743 197.117C196.992 246.025 118.921 271.253 91.8338 353.823C61.3736 446.677 81.0803 541.899 123.88 605.18C167.582 669.796 237.487 697.193 312.991 680.814C389.779 664.156 467.331 608.13 516.072 520.101C563.445 434.542 569.32 334 552.783 247.73C537.108 165.951 498.309 91.5958 431.745 80.1771Z" stroke-width="6" stroke="#52331D" mask="url(#stroke1_52_70)"/>
+</g>
+<mask id="mask0_52_70" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="77" y="79" width="485" height="607">
+<use xlink:href="#stroke2_52_70" fill="#FFD98A"/>
+<mask id="stroke3_52_70" fill="white">
+<use xlink:href="#stroke2_52_70"/>
+</mask>
+<path d="M431.745 80.1771C371.694 69.8757 316.711 149.644 257.743 197.117C196.991 246.025 118.92 271.253 91.8333 353.823C61.3732 446.677 81.0798 541.899 123.879 605.18C167.582 669.796 237.486 697.193 312.99 680.814C389.779 664.156 467.331 608.13 516.072 520.101C563.444 434.542 569.32 334 552.783 247.73C537.107 165.951 498.309 91.5958 431.745 80.1771Z" stroke-width="6" stroke="#52331D" mask="url(#stroke3_52_70)"/>
+</mask>
+<g mask="url(#mask0_52_70)">
+<rect x="29.0005" y="60" width="630" height="650" fill="url(#pattern0_52_70)"/>
+</g>
+<defs>
+<filter id="filter0_d_52_70" x="74.0928" y="76.2681" width="500.057" height="622.186" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="10" dy="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.545098 0 0 0 0 0.054902 0 0 0 0 0.0627451 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_52_70"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_52_70" result="shape"/>
+</filter>
+<path id="stroke0_52_70" d="M431.745 80.1771C371.695 69.8757 316.711 149.644 257.743 197.117C196.992 246.025 118.921 271.253 91.8338 353.823C61.3737 446.677 81.0803 541.899 123.88 605.18C167.582 669.796 237.487 697.193 312.991 680.814C389.779 664.156 467.331 608.13 516.072 520.101C563.445 434.542 569.32 334 552.783 247.73C537.108 165.951 498.309 91.5958 431.745 80.1771Z" fill-rule="evenodd" clip-rule="evenodd"/>
+<path id="stroke2_52_70" d="M431.745 80.1771C371.694 69.8757 316.711 149.644 257.743 197.117C196.991 246.025 118.92 271.253 91.8333 353.823C61.3732 446.677 81.0798 541.899 123.879 605.18C167.582 669.796 237.486 697.193 312.99 680.814C389.779 664.156 467.331 608.13 516.072 520.101C563.444 434.542 569.32 334 552.783 247.73C537.107 165.951 498.309 91.5958 431.745 80.1771Z" fill-rule="evenodd" clip-rule="evenodd"/>
+<pattern id="pattern0_52_70" patternUnits="userSpaceOnUse" patternTransform="matrix(25.5408 0 0 51.0816 29.0005 60)" preserveAspectRatio="none" viewBox="0 0 37.56 75.12" width="1" height="1">
+<use xlink:href="#pattern0_52_70_inner" transform="translate(-37.56 0)"/>
+<g id="pattern0_52_70_inner">
+<circle cx="6" cy="6" r="6" fill="#FFCE68"/>
+</g>
+<use xlink:href="#pattern0_52_70_inner" transform="translate(-18.78 37.56)"/>
+<use xlink:href="#pattern0_52_70_inner" transform="translate(18.78 37.56)"/>
+</pattern></defs>
+</svg>
