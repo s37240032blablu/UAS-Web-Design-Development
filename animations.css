@@ -1,0 +1,97 @@
+.basic-trigger {
+  display: grid;
+  min-width: 0;
+}
+
+.details, .character {
+  overflow: clip;
+  overflow-clip-margin: 12px;
+}
+
+.card.basic {
+  --entry-x: max(-787px, -54.6528vw);
+}
+
+.card.personality {
+  --entry-x: min(788px, 54.7222vw);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .details.motion-ready:not(.is-revealing):not(.is-revealed) .card,
+  .character.motion-ready:not(.is-revealing):not(.is-revealed) h2,
+  .character.motion-ready:not(.is-revealing):not(.is-revealed) .sheet-link {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .details.is-revealing .card {
+    animation: figma-card-enter 1022.094ms linear both;
+  }
+
+  .character.is-revealing h2 {
+    animation: figma-sheet-title 650ms ease-out both;
+  }
+
+  .character.is-revealing .sheet-link {
+    animation: figma-sheet-image 650ms ease-out both;
+  }
+}
+
+
+@keyframes figma-card-enter {
+  0% { transform: translateX(calc(var(--entry-x) * 1.000000)); }
+  2.5% { transform: translateX(calc(var(--entry-x) * 0.971306)); }
+  5% { transform: translateX(calc(var(--entry-x) * 0.899354)); }
+  7.5% { transform: translateX(calc(var(--entry-x) * 0.801797)); }
+  10% { transform: translateX(calc(var(--entry-x) * 0.692049)); }
+  12.5% { transform: translateX(calc(var(--entry-x) * 0.579912)); }
+  15% { transform: translateX(calc(var(--entry-x) * 0.472196)); }
+  17.5% { transform: translateX(calc(var(--entry-x) * 0.373304)); }
+  20% { transform: translateX(calc(var(--entry-x) * 0.285760)); }
+  22.5% { transform: translateX(calc(var(--entry-x) * 0.210674)); }
+  25% { transform: translateX(calc(var(--entry-x) * 0.148129)); }
+  27.5% { transform: translateX(calc(var(--entry-x) * 0.097508)); }
+  30% { transform: translateX(calc(var(--entry-x) * 0.057743)); }
+  32.5% { transform: translateX(calc(var(--entry-x) * 0.027524)); }
+  35% { transform: translateX(calc(var(--entry-x) * 0.005442)); }
+  37.5% { transform: translateX(calc(var(--entry-x) * -0.009904)); }
+  40% { transform: translateX(calc(var(--entry-x) * -0.019829)); }
+  42.5% { transform: translateX(calc(var(--entry-x) * -0.025525)); }
+  45% { transform: translateX(calc(var(--entry-x) * -0.028030)); }
+  47.5% { transform: translateX(calc(var(--entry-x) * -0.028226)); }
+  50% { transform: translateX(calc(var(--entry-x) * -0.026837)); }
+  52.5% { transform: translateX(calc(var(--entry-x) * -0.024443)); }
+  55% { transform: translateX(calc(var(--entry-x) * -0.021492)); }
+  57.5% { transform: translateX(calc(var(--entry-x) * -0.018321)); }
+  60% { transform: translateX(calc(var(--entry-x) * -0.015172)); }
+  62.5% { transform: translateX(calc(var(--entry-x) * -0.012207)); }
+  65% { transform: translateX(calc(var(--entry-x) * -0.009527)); }
+  67.5% { transform: translateX(calc(var(--entry-x) * -0.007187)); }
+  70% { transform: translateX(calc(var(--entry-x) * -0.005204)); }
+  72.5% { transform: translateX(calc(var(--entry-x) * -0.003572)); }
+  75% { transform: translateX(calc(var(--entry-x) * -0.002267)); }
+  77.5% { transform: translateX(calc(var(--entry-x) * -0.001255)); }
+  80% { transform: translateX(calc(var(--entry-x) * -0.000497)); }
+  82.5% { transform: translateX(calc(var(--entry-x) * 0.000046)); }
+  85% { transform: translateX(calc(var(--entry-x) * 0.000414)); }
+  87.5% { transform: translateX(calc(var(--entry-x) * 0.000642)); }
+  90% { transform: translateX(calc(var(--entry-x) * 0.000763)); }
+  92.5% { transform: translateX(calc(var(--entry-x) * 0.000804)); }
+  95% { transform: translateX(calc(var(--entry-x) * 0.000789)); }
+  97.5% { transform: translateX(calc(var(--entry-x) * 0.000736)); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes figma-sheet-title {
+  0%   { transform: translate(min(13px, 0.9028vw), min(529px, 36.7361vw)); }
+  72%  { transform: translate(0, -8px); }
+  88%  { transform: translate(0, 3px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes figma-sheet-image {
+  0%   { transform: translateY(min(642px, 44.5833vw)); }
+  72%  { transform: translateY(-10px); }
+  88%  { transform: translateY(4px); }
+  100% { transform: translateY(0); }
+}
