@@ -1,4 +1,3 @@
-/* Animasi berjalan sekali ketika 20% bagian terlihat; refresh mereset status. */
 (() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const sections = document.querySelectorAll('.details, .character');
@@ -26,7 +25,6 @@
       .then(() => finish(section));
   }
 
-  // Browser tanpa IntersectionObserver tetap menampilkan semua konten.
   if (!('IntersectionObserver' in window) || reducedMotion.matches) {
     sections.forEach(finish);
     return;
@@ -47,7 +45,6 @@
   sections.forEach(section => {
     section.classList.add('motion-ready');
     observer.observe(section);
-    // Tautan yang mendapat fokus keyboard tidak boleh tetap tersembunyi.
     section.addEventListener('focusin', () => reveal(section));
   });
 
