@@ -14,7 +14,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* NAVBAR */
 header {
     background: #941414;
     height: 60px;
@@ -51,7 +50,6 @@ nav a {
     border-radius: 20px;
 }
 
-/* JUDUL */
 .judul {
     background: #941414;
     color: white;
