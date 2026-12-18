@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu — Barokah Maslahat</title>
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="navbar.css">
+
+    <style>
+      .meng-menu-wrapper {
+        position: fixed;
+        bottom: 0px;
+        left: 0px;
+        animation-name: Meng-menu;
+        animation-duration: 2s;
+        animation-fill-mode: forwards;
+        cursor: pointer;
+      }
+
+      .meng-menu {
+        transition: transform 0.15s ease;
+      }
+
+      .meng-menu-wrapper:active .meng-menu {
+        transform: scale(1.15);
+      }
+
+      @keyframes Meng-menu {
+        0%    {bottom: -500px; left: -200px;transform: rotate(50deg);}
+        25%   {bottom: -200px; left: -50px; transform: rotate(30deg);}
+        65%   {bottom: -200px; left: -50px; transform: rotate(30deg);}
+        100%  {bottom: 50px;  left: 50px;   transform: rotate(0deg);}
+      }
+
+    </style>
+
+  </head>
+  <body>
+<header class="navbar">
+  <div class="navbar-inner">
+    <a class="navbar-brand" href="index.html" aria-label="Barokah Maslahat — Beranda">
+      <img src="assets/bm-logo.png" alt="Barokah Maslahat" width="64" height="55">
+    </a>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="tentangMeng.html">Tentang Meng</a></li>
+        <li><a href="merch.html">Merch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+    <main class="page-placeholder">
+      <img src="image 7.png" alt="menu_bg" style="width:80vw";height:auto;>
+
+      <div class="meng-menu-wrapper">
+        <img class="meng-menu" src="Meng-menu.png" style="width:25vw";height:auto;>
+      </div>
+    </main>
+  </body>
+</html>

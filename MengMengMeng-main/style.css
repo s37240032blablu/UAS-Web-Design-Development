@@ -1,0 +1,649 @@
+/* Font lokal */
+@font-face {
+  font-family: Itim;
+  src: url('assets/fonts/Itim-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Jakarta;
+  src: url('assets/fonts/PlusJakartaSans.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Nunito;
+  src: url('assets/fonts/Nunito.ttf') format('truetype');
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Strawberry;
+  src: url('assets/fonts/strawberry/Strawberry Muffins Demo.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* Ukuran teks tetap terbaca; lebar kolom dan jarak menyesuaikan layar. */
+:root {
+  font-size: 100%;
+  --brown: #52331d;
+  --cream: #fff6e6;
+  --red: #8b0e10;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--brown);
+  /* Siklus utuh 1280px: grid dan motif tersambung pada kedua sumbu. */
+  background: #fceace url('assets/bg-tile.svg') repeat top center;
+  background-size: 1280px 1280px;
+  font-family: Itim, cursive;
+}
+
+/* Main memenuhi layar; isi hero tetap dibatasi agar nyaman dibaca. */
+main {
+  width: 100%;
+}
+
+p, h1, h2, dl, dd {
+  margin: 0;
+}
+
+/* Bagian pembuka dan ilustrasi Memeng */
+.hero {
+  /* Banner detail dimulai setelah layar pembuka. */
+  min-height: 100vh;
+  min-height: 100svh;
+  max-width: 90rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 3vw, 48px);
+  padding: clamp(32px, 5vw, 80px) clamp(24px, 4vw, 64px);
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  max-width: 655px;
+  aspect-ratio: 655.4 / 768.5;
+  margin: 0 auto;
+}
+
+.blob {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: auto;
+}
+
+.meng {
+  position: absolute;
+  transform: rotate(3.85deg);
+  transform-origin: top left;
+  filter: drop-shadow(-5px 6px 0 #52331d);
+  left: 12.91%;
+  top: 2.21%;
+  width: 86.52%;
+  height: 92.26%;
+}
+
+.ornament {
+  position: absolute;
+  object-fit: contain;
+}
+
+.star2 {
+  left: 74.13%;
+  top: 43.46%;
+  width: 8.68%;
+  height: 7.4%;
+}
+
+.star1 {
+  left: 25.6%;
+  top: 14.25%;
+  width: 6.47%;
+  height: 6.56%;
+}
+
+.star {
+  left: 30.04%;
+  top: 10.62%;
+  width: 3.7%;
+  height: 3.75%;
+}
+
+.chili {
+  left: 13.5%;
+  top: 65.32%;
+  width: 8.42%;
+  height: 8.28%;
+}
+
+.cup {
+  transform: rotate(12.68deg);
+  left: 17.19%;
+  top: 33.57%;
+  width: 7.32%;
+  height: 6.9%;
+}
+
+.ramen {
+  transform: rotate(-17.18deg);
+  left: 78.27%;
+  top: 25.6%;
+  width: 7.01%;
+  height: 5.98%;
+}
+
+.paw {
+  transform: scaleX(-1);
+  left: 62.7%;
+  top: 66.1%;
+  width: 10.22%;
+  height: 11.32%;
+}
+
+.speech {
+  position: absolute;
+  left: 62.7%;
+  top: 10.28%;
+  width: 26.09%;
+  height: 6.9%;
+  font-size: clamp(10px, 2.65vw, 16px);
+}
+
+.speech img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Judul dan cerita karakter */
+.intro {
+  min-width: 0;
+  width: 100%;
+  max-width: 613px;
+  margin-inline: auto;
+}
+
+.tag {
+  display: table;
+  margin-left: .375rem;
+  background: var(--red);
+  color: #fff6e6;
+  border-radius: 6.1875rem;
+  padding: .3125rem .875rem;
+  font-size: 1rem;
+  line-height: 1.225rem;
+  transform: rotate(-2deg);
+}
+
+h1 {
+  margin-top: 12px;
+  padding-bottom: 0.08em;
+  color: #2b1608;
+  font-family: Itim, cursive;
+  font-size: clamp(64px, 8.6vw, 124px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+  -webkit-text-stroke: 0.008em #2b1608;
+  text-shadow:
+    0.045em 0.045em 0 #ffd98a,
+    0.065em 0.065em 0 #52331d;
+}
+
+.quote {
+  font-size: clamp(22px, 2vw, 28.8px);
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+.story {
+  margin-top: 24px;
+  padding: clamp(24px, 2.5vw, 36px);
+  border: 3px solid var(--brown);
+  border-radius: 32px;
+  background: var(--cream);
+  box-shadow: 8px 8px #f7dcb2;
+  font: 500 clamp(16px, 1.32vw, 19px) / 1.6 Jakarta, sans-serif;
+  color: #3b2414;
+}
+
+.story p + p {
+  margin-top: 18px;
+}
+
+/* Banner Detail Memeng memakai ornamen SVG asli. */
+.detail-banner {
+  width: 100%;
+  height: clamp(76px, 7.8vw, 112px);
+  background: url('assets/detail-memeng-bg.svg') no-repeat top center;
+  /* Potong sisi ornamen di HP supaya lekuknya tidak terlalu kecil. */
+  background-size: max(100%, 900px) 100%;
+}
+
+.detail-banner-content {
+  display: grid;
+  grid-template-columns: clamp(40px, 5vw, 68px) minmax(0, 1fr) clamp(40px, 5vw, 68px);
+  align-items: center;
+  gap: clamp(8px, 2vw, 24px);
+  width: min(1174px, calc(100% - 40px));
+  height: 69%;
+  margin-inline: auto;
+}
+
+.detail-banner-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 58px;
+  object-fit: contain;
+}
+
+.detail-banner h2 {
+  min-width: 0;
+  color: #fff6e6;
+  font: 400 clamp(24px, 3.1vw, 44px) / 1.2 Itim, cursive;
+  text-align: center;
+}
+/* Kartu informasi dan kepribadian */
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(32px, 7vw, 120px);
+  width: min(1174px, calc(100% - 64px));
+  margin-inline: auto;
+  padding-block: clamp(48px, 6vw, 88px);
+}
+
+.card {
+  position: relative;
+  min-width: 0;
+  padding: 20px clamp(24px, 2.9vw, 42px) 40px;
+  font: 400 clamp(24px, 2.5vw, 36px) / 1.2 Strawberry, Itim, cursive;
+  isolation: isolate;
+}
+
+.card:before {
+  content: '';
+  position: absolute;
+  inset: 3.229rem 0 0;
+  border: .1875rem solid #fbd3af;
+  background: #f8dcb1;
+  border-radius: 3.125rem;
+  box-shadow: .5rem .5rem #52331d, 0 .25rem .25rem #0004;
+  z-index: -1;
+}
+
+.card h2 {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 32px;
+  padding: 20px 16px;
+  border-radius: 28px;
+  background: #54331e;
+  color: #fff7ec;
+  font: 400 clamp(24px, 2.5vw, 36px) / 1.2 Strawberry, Itim, cursive;
+}
+
+.card h2:before {
+  content: '';
+  position: absolute;
+  left: -1rem;
+  right: -1rem;
+  top: -.9375rem;
+  height: 3.4375rem;
+  border: .1875rem solid #fbd3af;
+  border-radius: 1.84375rem 1.84375rem 0 0;
+  background: #f8dcb1;
+  z-index: -1;
+}
+
+dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  column-gap: 8px;
+  margin-bottom: 24px;
+}
+
+dt {
+  font-weight: 400;
+}
+
+dd {
+  position: relative;
+  padding-left: .9rem;
+}
+
+dd:before {
+  content: ':';
+  position: absolute;
+  left: 0;
+}
+
+.personality h2 {
+  padding-inline: 16px;
+}
+
+.personality dl > div {
+  margin-bottom: 1.55rem;
+}
+
+.personality dd {
+  font-size: clamp(23px, 2.23vw, 32px);
+  line-height: 1.25;
+}
+
+/* Character sheet */
+.character {
+  width: min(1080px, calc(100% - 64px));
+  margin: 0 auto clamp(48px, 6vw, 88px);
+}
+
+.character h2 {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: clamp(22px, 2.4vw, 34px) clamp(24px, 5vw, 72px);
+  border-radius: 60px;
+  background: #fedd9f;
+  color: #8a0f10;
+  text-align: center;
+  font: 400 clamp(32px, 3.33vw, 48px) / 1.2 Strawberry, Itim, cursive;
+}
+
+.sheet-link {
+  display: block;
+  margin-top: clamp(32px, 4vw, 64px);
+  border-radius: 16px;
+  line-height: 0;
+}
+
+.sheet-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sheet-link:focus-visible {
+  outline: .25rem solid var(--red);
+  outline-offset: .5rem;
+}
+
+/* Footer */
+footer {
+  width: 100%;
+  padding: 32px 24px;
+  background: var(--red);
+  color: #fff6e6;
+  text-align: center;
+}
+
+footer img {
+  display: block;
+  width: 5.9375rem;
+  height: 5rem;
+  object-fit: contain;
+  margin: auto;
+}
+
+footer p {
+  margin-top: .6875rem;
+  font-size: 1.5rem;
+  line-height: 2.4375rem;
+}
+
+footer address {
+  font: 400 1rem/1.625rem Nunito, sans-serif;
+}
+
+
+/* Baris panjang boleh membungkus tanpa keluar dari kartu. */
+dt, dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+dl > div:last-child {
+  margin-bottom: 0;
+}
+
+.personality dd br {
+  display: none;
+}
+
+footer address {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+/* Tablet: susun pengantar vertikal sebelum kolom menjadi terlalu sempit. */
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .portrait {
+    max-width: 480px;
+  }
+
+  .details {
+    gap: 32px;
+  }
+
+  .card {
+    padding-inline: 24px;
+    font-size: 25px;
+  }
+
+  .card h2 {
+    font-size: 26px;
+  }
+
+  .personality dd {
+    font-size: 24px;
+  }
+}
+
+/* Ponsel dan tablet kecil: kartu menjadi satu kolom. */
+@media (max-width: 760px) {
+  .hero {
+    padding: 24px;
+  }
+
+  .details {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(510px, calc(100% - 48px));
+    gap: 40px;
+    padding-block: 48px;
+  }
+
+  .card h2 {
+    font-size: clamp(24px, 5vw, 32px);
+  }
+
+  dl > div {
+    grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+  }
+
+  .character {
+    width: calc(100% - 48px);
+  }
+
+  footer p {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  footer address {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+}
+
+/* Ponsel kecil: sisakan ruang untuk isi kartu dan bayangannya. */
+@media (max-width: 380px) {
+  .hero {
+    padding-inline: 16px;
+  }
+
+  .details, .character {
+    width: calc(100% - 40px);
+  }
+
+  .card {
+    padding-inline: 20px;
+    font-size: 22px;
+  }
+
+  .card h2 {
+    padding-inline: 12px;
+    font-size: 24px;
+  }
+
+  .personality dd {
+    font-size: 22px;
+  }
+
+  .story {
+    padding: 20px;
+  }
+}
+
+/* Animasi Figma dengan pemicu scroll 20% → Smart Animate.
+   Gentle Spring: mass 1, stiffness 100, damping 15, velocity 0.
+   Sampel kurva spring selama 1022.094ms; jarak mengikuti lebar layar. */
+.basic-trigger {
+  display: grid;
+  min-width: 0;
+}
+
+.details, .character {
+  overflow: clip;
+  overflow-clip-margin: 12px;
+}
+
+.card.basic {
+  --entry-x: max(-787px, -54.6528vw);
+}
+
+.card.personality {
+  --entry-x: min(788px, 54.7222vw);
+}
+
+/* Sembunyikan hanya setelah JavaScript siap; area pemicu tetap stabil. */
+@media (prefers-reduced-motion: no-preference) {
+  .details.motion-ready:not(.is-revealing):not(.is-revealed) .card,
+  .character.motion-ready:not(.is-revealing):not(.is-revealed) h2,
+  .character.motion-ready:not(.is-revealing):not(.is-revealed) .sheet-link {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .details.is-revealing .card {
+    animation: figma-card-enter 1022.094ms linear both;
+  }
+
+  .character.is-revealing h2 {
+    animation: figma-sheet-title 650ms ease-out both;
+  }
+
+  .character.is-revealing .sheet-link {
+    animation: figma-sheet-image 650ms ease-out both;
+  }
+}
+/* Kedua kartu memakai satu kurva; tanda --entry-x menentukan arah. */
+@keyframes figma-card-enter {
+  0% { transform: translateX(calc(var(--entry-x) * 1.000000)); }
+  2.5% { transform: translateX(calc(var(--entry-x) * 0.971306)); }
+  5% { transform: translateX(calc(var(--entry-x) * 0.899354)); }
+  7.5% { transform: translateX(calc(var(--entry-x) * 0.801797)); }
+  10% { transform: translateX(calc(var(--entry-x) * 0.692049)); }
+  12.5% { transform: translateX(calc(var(--entry-x) * 0.579912)); }
+  15% { transform: translateX(calc(var(--entry-x) * 0.472196)); }
+  17.5% { transform: translateX(calc(var(--entry-x) * 0.373304)); }
+  20% { transform: translateX(calc(var(--entry-x) * 0.285760)); }
+  22.5% { transform: translateX(calc(var(--entry-x) * 0.210674)); }
+  25% { transform: translateX(calc(var(--entry-x) * 0.148129)); }
+  27.5% { transform: translateX(calc(var(--entry-x) * 0.097508)); }
+  30% { transform: translateX(calc(var(--entry-x) * 0.057743)); }
+  32.5% { transform: translateX(calc(var(--entry-x) * 0.027524)); }
+  35% { transform: translateX(calc(var(--entry-x) * 0.005442)); }
+  37.5% { transform: translateX(calc(var(--entry-x) * -0.009904)); }
+  40% { transform: translateX(calc(var(--entry-x) * -0.019829)); }
+  42.5% { transform: translateX(calc(var(--entry-x) * -0.025525)); }
+  45% { transform: translateX(calc(var(--entry-x) * -0.028030)); }
+  47.5% { transform: translateX(calc(var(--entry-x) * -0.028226)); }
+  50% { transform: translateX(calc(var(--entry-x) * -0.026837)); }
+  52.5% { transform: translateX(calc(var(--entry-x) * -0.024443)); }
+  55% { transform: translateX(calc(var(--entry-x) * -0.021492)); }
+  57.5% { transform: translateX(calc(var(--entry-x) * -0.018321)); }
+  60% { transform: translateX(calc(var(--entry-x) * -0.015172)); }
+  62.5% { transform: translateX(calc(var(--entry-x) * -0.012207)); }
+  65% { transform: translateX(calc(var(--entry-x) * -0.009527)); }
+  67.5% { transform: translateX(calc(var(--entry-x) * -0.007187)); }
+  70% { transform: translateX(calc(var(--entry-x) * -0.005204)); }
+  72.5% { transform: translateX(calc(var(--entry-x) * -0.003572)); }
+  75% { transform: translateX(calc(var(--entry-x) * -0.002267)); }
+  77.5% { transform: translateX(calc(var(--entry-x) * -0.001255)); }
+  80% { transform: translateX(calc(var(--entry-x) * -0.000497)); }
+  82.5% { transform: translateX(calc(var(--entry-x) * 0.000046)); }
+  85% { transform: translateX(calc(var(--entry-x) * 0.000414)); }
+  87.5% { transform: translateX(calc(var(--entry-x) * 0.000642)); }
+  90% { transform: translateX(calc(var(--entry-x) * 0.000763)); }
+  92.5% { transform: translateX(calc(var(--entry-x) * 0.000804)); }
+  95% { transform: translateX(calc(var(--entry-x) * 0.000789)); }
+  97.5% { transform: translateX(calc(var(--entry-x) * 0.000736)); }
+  100% { transform: translateX(calc(var(--entry-x) * 0.000000)); }
+}
+
+/* Naik sedikit melewati posisi akhir, lalu memantul lembut. */
+@keyframes figma-sheet-title {
+  0% {
+    transform: translate(min(13px, 0.9028vw), min(529px, 36.7361vw));
+  }
+  72% {
+    transform: translate(0, -8px);
+  }
+  88% {
+    transform: translate(0, 3px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+@keyframes figma-sheet-image {
+  0% {
+    transform: translateY(min(642px, 44.5833vw));
+  }
+  72% {
+    transform: translateY(-10px);
+  }
+  88% {
+    transform: translateY(4px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+/* Hormati preferensi reduced motion pada semua perangkat. */
+@media (prefers-reduced-motion: reduce) {
+  .details.is-revealing .card,
+  .character.is-revealing h2,
+  .character.is-revealing .sheet-link {
+    animation: none;
+  }
+}

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Kenalan dengan Memeng, kucing kampung yang enerjik, suka jajan, dan menjadi pelayan Barokah Maslahat."
+    >
+    <title>Tentang Meng — Memeng</title>
+    <link rel="stylesheet" href="tentangMeng.css">
+    <link rel="stylesheet" href="navbar.css">
+    <script src="animations.js" defer></script>
+  </head>
+  <body>
+    <!-- Navbar: template yang bisa dipakai ulang ada di navbar.html. -->
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="index.html" aria-label="Barokah Maslahat — Beranda">
+          <img src="assets/bm-logo.png" alt="Barokah Maslahat" width="64" height="55">
+        </a>
+        <nav aria-label="Navigasi utama">
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="tentangMeng.html" aria-current="page">Tentang Meng</a></li>
+            <li><a href="merch.html">Merch</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="tentang-meng">
+      <!-- Ilustrasi, nama, dan cerita Memeng -->
+      <section class="hero" aria-labelledby="nama">
+        <div class="portrait">
+          <img class="blob" src="assets/blobs.svg" alt="" width="656" height="759">
+          <img
+            class="meng"
+            src="assets/meng.png"
+            alt="Memeng, gadis kucing dengan seragam pelayan Barokah Maslahat"
+            width="1600"
+            height="2000"
+          >
+          <img class="ornament star2" src="assets/star2.svg" alt="">
+          <img class="ornament star1" src="assets/star1.svg" alt="">
+          <img class="ornament star" src="assets/star.svg" alt="">
+          <img class="ornament chili" src="assets/chili.svg" alt="">
+          <img class="ornament cup" src="assets/cup.svg" alt="">
+          <img class="ornament ramen" src="assets/ramen.svg" alt="">
+          <img class="ornament paw" src="assets/paw.svg" alt="">
+          <div class="speech">
+            <img src="assets/chat.svg" alt="Nyeblak uhuy!" width="171" height="53">
+          </div>
+        </div>
+        <div class="intro">
+          <p class="tag">Kucing kampung • Pelayan BM</p>
+          <h1 id="nama">Memeng</h1>
+          <p class="quote">“Dahar mah naon we nu penting mah wareg”</p>
+          <div class="story">
+            <p>
+              Memeng adalah seekor kucing kampung yang dulunya hidup berkelana di kota sebelum akhirnya
+              bergabung dengan Barokah Maslahat (BM) sebagai pelayan sekaligus asisten belanja.
+            </p>
+            <p>
+              Enerjik, suka jajan, dan agak temperamental, Memeng dikenal tidak pandai menyembunyikan
+              kekesalannya. Meski cukup profesional saat bekerja, ia sering diam-diam mencicipi dagangan
+              sendiri.
+            </p>
+            <p>
+              Selain gaptek, ia punya kegemaran unik menjelajahi Google Street View untuk melihat
+              berbagai kota dan negara, sambil bermimpi suatu hari bisa mengunjunginya secara langsung.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Banner pembatas sebelum informasi karakter. -->
+      <header class="detail-banner">
+        <div class="detail-banner-content">
+          <img class="detail-banner-logo" src="assets/bm-logo.png" alt="Barokah Maslahat" width="75" height="64">
+          <h2 id="detail-heading">Detail Memeng</h2>
+        </div>
+      </header>
+      <!-- Informasi dasar dan kepribadian -->
+      <section class="details" aria-labelledby="detail-heading">
+
+        <div class="basic-trigger">
+          <article class="card basic">
+            <h2>Basic Information</h2>
+            <dl>
+              <div>
+                <dt>Name</dt>
+                <dd>Memeng</dd>
+              </div>
+              <div>
+                <dt>Nickname</dt>
+                <dd>Meng</dd>
+              </div>
+              <div>
+                <dt>Gender</dt>
+                <dd>Female</dd>
+              </div>
+              <div>
+                <dt>Age</dt>
+                <dd>16</dd>
+              </div>
+              <div>
+                <dt>Birthday</dt>
+                <dd>September 15th</dd>
+              </div>
+              <div>
+                <dt>Height</dt>
+                <dd>154 CM</dd>
+              </div>
+              <div>
+                <dt>Species</dt>
+                <dd>Domestic Cat<br> (Stray Cat)</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+        <article class="card personality">
+          <h2>Personality &amp; Identitiy</h2>
+          <dl>
+            <div>
+              <dt>Jobdesk</dt>
+              <dd>Seruing, Shopping</dd>
+            </div>
+            <div>
+              <dt>Personality</dt>
+              <dd>Energetic, Playful,<br> Short-tempered</dd>
+            </div>
+            <div>
+              <dt>Fav Food</dt>
+              <dd>Seblak, Bakso,<br> Mie Ayam</dd>
+            </div>
+            <div>
+              <dt>Fav Drink</dt>
+              <dd>Es teh manis, Es<br> jeruk, Minuman<br> Sachet</dd>
+            </div>
+            <div>
+              <dt>Hobbies</dt>
+              <dd>
+                Playing with cats,<br> Jajan, Mantengin<br> Google Streetview<br> (Belum pernah<br>
+                Jalan-jalan)
+              </dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+      <!-- Gambar referensi karakter; klik untuk ukuran penuh -->
+      <section class="character" aria-labelledby="sheet-heading">
+        <h2 id="sheet-heading">Character Sheet</h2>
+        <a
+          class="sheet-link"
+          href="assets/character-sheet.png"
+          target="_blank"
+          rel="noopener"
+          aria-label="Buka character sheet Memeng ukuran penuh"
+        >
+          <img
+            src="assets/character-sheet.png"
+            width="1080"
+            height="1440"
+            alt="Character sheet Memeng: tampak depan, samping, belakang, serta tiga ekspresi wajah"
+          >
+        </a>
+      </section>
+    </main>
+    <footer>
+      <img src="assets/bm-logo.png" width="95" height="80" alt="Barokah Maslahat">
+      <p>“Dahar mah naon we nu penting mah wareg”</p>
+      <address>
+        Jl. Letda T. Asmita No. 91, Nanggeleng, Kec. Citamiang, Kota Sukabumi, Jawa Barat.
+      </address>
+    </footer>
+  </body>
+</html>
