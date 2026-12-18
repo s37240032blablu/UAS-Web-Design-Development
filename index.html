@@ -2,30 +2,207 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home — Barokah Maslahat</title>
     <link rel="stylesheet" href="pages.css">
     <link rel="stylesheet" href="navbar.css">
-  </head>
-  <body>
-<header class="navbar">
-  <div class="navbar-inner">
-    <a class="navbar-brand" href="index.html" aria-label="Barokah Maslahat — Beranda">
-      <img src="assets/bm-logo.png" alt="Barokah Maslahat" width="64" height="55">
-    </a>
-    <nav aria-label="Navigasi utama">
-      <ul>
-        <li><a href="index.html" aria-current="page">Beranda</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="tentangMeng.html">Tentang Meng</a></li>
-        <li><a href="merch.html">Merch</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+    
+    <style>
+      @font-face {
+        font-family: Strawberry;
+        src: url('assets/fonts/strawberry/Strawberry Muffins Demo.ttf') format('truetype');
+        font-display: swap;
+      }
 
-    <main class="page-placeholder">
-      <h1>ini page beranda</h1>
+      /*Laptop duh*/
+      @media screen and (min-width: 769px) {
+        .main-content {
+          position: relative;
+          display: flex;
+          flex-direction: row;
+          overflow: clip;
+        }
+        .brand {
+          margin: 2.4vw 6vw;
+          display: flex;
+          flex-direction: column;
+          row-gap: 2vw;
+          background-color: #FCEACE;
+          border: 4px solid #592E1F;
+          border-radius: 2vw;
+          padding: 2vw;
+        }
+        .nama-brand {
+          display: inline-block;
+          width: fit-content;
+          padding: 0.4vw 3.6vw;
+          color: #FFF7EC;
+          font-family: Strawberry;
+          font-size: 2.4vw;
+          background-color: #592E1F;
+          border-radius: 1.2vw;
+        }
+        .foto-brand {
+          width: 48vw;
+          height: 32vw;
+          object-fit: cover;
+          object-position: center;
+          border-radius: 1.6vw;
+        }
+        .tagline {
+          color: #592E1F;
+          font-size: 3vw;
+          font-family: Strawberry;
+        }
+        .alamat {
+          position: static;
+        }
+        .meng-alamat {
+          position: absolute;
+          display: block;
+          bottom: -40px;
+          right: 0px;
+          width: 44vw;
+          rotate: -9deg;
+        }
+      }
+
+      /* Tablet */
+      @media screen and (min-width: 427px) and (max-width: 768px) {
+        .main-content {
+          position: relative;
+          display: flex;
+          flex-direction: row;
+          overflow: clip;
+        }
+        .brand {
+          margin: 2.4vw 6vw;
+          display: flex;
+          flex-direction: column;
+          row-gap: 2vw;
+          background-color: #FCEACE;
+          border: 4px solid #592E1F;
+          border-radius: 2vw;
+          padding: 2vw;
+        }
+        .nama-brand {
+          display: inline-block;
+          width: fit-content;
+          padding: 0.4vw 3.6vw;
+          color: #FFF7EC;
+          font-family: Strawberry;
+          font-size: 2.4vw;
+          background-color: #592E1F;
+          border-radius: 1.2vw;
+        }
+        .foto-brand {
+          width: 48vw;
+          height: 32vw;
+          object-fit: cover;
+          object-position: center;
+          border-radius: 1.6vw;
+        }
+        .tagline {
+          color: #592E1F;
+          font-size: 3vw;
+          font-family: Strawberry;
+        }
+        .alamat {
+          position: static;
+        }
+        .meng-alamat {
+          position: absolute;
+          display: block;
+          bottom: -40px;
+          right: 0px;
+          width: 44vw;
+          rotate: -9deg;
+        }      
+      }
+
+      /*HP*/
+      @media screen and (max-width: 426px) {
+        .main-content {
+          display: flex;
+          flex-direction: column;
+          overflow: clip;
+          justify-content: center;
+        }
+        .brand {
+          margin: 2.4vh 8vw;
+          display: flex;
+          flex-direction: column;
+          row-gap: 2vw;
+          background-color: #FCEACE;
+          border: 4px solid #592E1F;
+          border-radius: 2vw;
+          padding: 2vw;
+        }
+        .nama-brand {
+          display: inline-block;
+          width: fit-content;
+          padding: 0.4vw 3.6vw;
+          color: #FFF7EC;
+          font-family: Strawberry;
+          font-size: 2.4vw;
+          background-color: #592E1F;
+          border-radius: 1.2vw;
+        }
+        .foto-brand {
+          width: 320px;
+          height: 200px;
+          object-fit: cover;
+          object-position: center;
+          border-radius: 1.6vw;
+        }
+        .tagline {
+          display: inline-block;
+          width: fit-content;
+          color: #592E1F;
+          font-size: 3vw;
+          font-family: Strawberry;
+        }
+        .alamat {
+          display: flex;
+          justify-content: center;
+        }
+        .meng-alamat {
+          width: 64%;
+        }
+      } 
+    </style>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="index.html" aria-label="Barokah Maslahat — Beranda">
+          <img src="assets/bm-logo.png" alt="Barokah Maslahat" width="64" height="55">
+        </a>
+        <nav aria-label="Navigasi utama">
+          <ul>
+            <li><a href="index.html" aria-current="page">Beranda</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="tentangMeng.html">Tentang Meng</a></li>
+            <li><a href="merch.html">Merch</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="brand">
+        <div class="nama-brand">
+          Mie Ayam Pangsit Barokah Mashalat
+        </div>
+        <img class="foto-brand" src="assets/Mie BM 7.jpg" alt="Foto Usaha"/>
+        <div class="tagline">
+          <b>#AnimekanUMKM</b>
+        </div>
+      </div>
+      <div class="alamat">
+        <img class="meng-alamat" src="assets/Meng 2.png" alt="Meng Alamat"/>
+      </div>
     </main>
   </body>
 </html>
