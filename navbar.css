@@ -1,4 +1,3 @@
-/* Sisakan ruang scrollbar yang sama pada halaman pendek maupun panjang. */
 html { scrollbar-gutter: stable; }
 
 @supports not (scrollbar-gutter: stable) {
