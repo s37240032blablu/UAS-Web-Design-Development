@@ -15,41 +15,21 @@ body {
 }
 
 /* NAVBAR */
-header {
-    background: #941414;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 5%;
-    border-bottom: 4px solid #f5d9b1;
-}
-
-.logo img{
-   width: 50px;
-}
-
-nav {
-    display: flex;
-    gap: 35px;
-    align-items: center;
-    padding: 0 12px;
-    background: #580E0E;
-    border-radius: 20px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 13px;
-}
-
-.merch {
-    background: #ffe1b5;
-    color: #941414;
-    padding: 10px 28px;
-    border-radius: 20px;
-}
+<header class="navbar">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="index.html" aria-label="Barokah Maslahat — Beranda">
+          <img src="assets/bm-logo.png" alt="Barokah Maslahat" width="64" height="55">
+        </a>
+        <nav aria-label="Navigasi utama">
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="tentangMeng.html" aria-current="page">Tentang Meng</a></li>
+            <li><a href="merch.html">Merch</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
 /* JUDUL */
 .judul {
